@@ -1,14 +1,19 @@
 # Hi, I'm Colin Butcher
-I'm a programmer, learning to build cool and interesting projects in Java and React Native.
+I'm a Computer Science student and programmer who enjoys building practical projects, exploring new technologies, and learning how software works from the ground up.
 
 ## Skills
-- Python, Java, React, React Native, MySQL, Jira
-- Git, GitHub
+
+**Languages:** Python, Java, JavaScript, SQL, HTML/CSS  
+**Frameworks:** React, React Native, FastAPI, libGDX  
+**Databases:** MySQL, PostgreSQL  
+**Tools:** Git, GitHub, Docker, Jira, Linux, VMware  
+**Networking:** REST APIs, SSH, Wireshark, Nmap
 
 ## Projects
-- [Inventory Manager App]
-- [Card Matching Minigame]
-- [Website]
+- [OpenInventory - Inventory Manager App]
+- [Linux Personal Home Server with Monitoring Website]
+- [Memory Card Matching Minigame]
+- [CookieClicker-Inspired Game]
 
 
 
