@@ -1,32 +1,15 @@
 # Hi, I'm Colin Butcher
-I'm a Computer Science student and programmer who enjoys building practical projects, exploring new technologies, and learning how software works from the ground up.
 
-## Skills
+I study computer science at the University of North Georgia. I’m interested in systems engineering and networking. At home, I run a Proxmox server, host a modded Minecraft server, and test used drives before putting them back into service.
 
-**Languages:** Python, Java, JavaScript, SQL, HTML/CSS  
-**Frameworks:** React, React Native, FastAPI, libGDX  
-**Databases:** MySQL, PostgreSQL  
-**Tools:** Git, GitHub, Docker, Jira, Linux, VMware  
-**Networking:** REST APIs, SSH, Wireshark, Nmap
+## Selected projects
 
-## Projects
-- [OpenInventory - Inventory Manager App]
-- [Linux Personal Home Server with Monitoring Website]
-- [Memory Card Matching Minigame]
-- [CookieClicker-Inspired Game]
+- [Home Server Dashboard](https://github.com/SSpacesu/server-dashboard) — For my senior capstone, I built a React dashboard for my Ubuntu server. It shows live resource usage, charts CPU and memory history from PostgreSQL, and lets me browse and upload files through a FastAPI backend.
+- [Object Detection and Distance Estimation](https://github.com/SSpacesu/Image-Object-and-Depth-Detection-with-Matlab) — Our five-person team built a MATLAB app that lets you click an object in a photo to see its label and estimated distance. I worked on click handling, YOLOv4 detection, and running depth models on the GPU.
+- [CardMatch](https://github.com/SSpacesu/CardMatch) — I built a browser memory game in React to practice interface design. Reusable card components and CSS flip animations show which cards are in play.
 
+## Tools I use
 
-
-
-<!--
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Systems and networking** — Ubuntu Server, Proxmox VE, systemd, NGINX, SSH, Tailscale
+- **Languages** — Python, Java, JavaScript, SQL, MATLAB, Bash
+- **Application development** — React, React Native, FastAPI, PostgreSQL, Git, Docker
