@@ -1,15 +1,23 @@
 # Hi, I'm Colin Butcher
 
-I study computer science at the University of North Georgia. I’m interested in systems engineering and networking. At home, I run a Proxmox server, host a modded Minecraft server, and test used drives before putting them back into service.
+I'm a Computer Science student and programmer who enjoys building practical projects, exploring new technologies, and learning how software works from the ground up.
 
-## Selected projects
+## Skills
 
-- [Home Server Dashboard](https://github.com/SSpacesu/server-dashboard) — For my senior capstone, I built a React dashboard for my Ubuntu server. It shows live resource usage, charts CPU and memory history from PostgreSQL, and lets me browse and upload files through a FastAPI backend.
-- [Object Detection and Distance Estimation](https://github.com/SSpacesu/Image-Object-and-Depth-Detection-with-Matlab) — Our five-person team built a MATLAB app that lets you click an object in a photo to see its label and estimated distance. I worked on click handling, YOLOv4 detection, and running depth models on the GPU.
-- [CardMatch](https://github.com/SSpacesu/CardMatch) — I built a browser memory game in React to practice interface design. Reusable card components and CSS flip animations show which cards are in play.
+**Languages:** Python, Java, JavaScript, TypeScript, SQL, MATLAB, HTML/CSS, GDScript  
+**Frameworks:** React, React Native, Expo, FastAPI, libGDX  
+**Databases:** PostgreSQL, MySQL  
+**Tools:** Git, GitHub, Docker, Vite, Gradle, Jira, Bash, PowerShell  
+**Networking:** TCP/IP, DNS, subnetting, SSH, Tailscale, Wireshark, Nmap  
+**Systems & Virtualization:** Ubuntu Server, Proxmox VE, VMware Workstation, NGINX, systemd  
+**Storage & Hardware:** Samba/SMB, LVM, SMART diagnostics, drive cloning, PC assembly  
+**Computer Vision:** MATLAB App Designer, YOLOv4, Depth Pro, Depth Anything V2, ONNX
 
-## Tools I use
+## Projects
 
-- **Systems and networking** — Ubuntu Server, Proxmox VE, systemd, NGINX, SSH, Tailscale
-- **Languages** — Python, Java, JavaScript, SQL, MATLAB, Bash
-- **Application development** — React, React Native, FastAPI, PostgreSQL, Git, Docker
+- [Linux Server Dashboard](https://github.com/SSpacesu/server-dashboard) — A web dashboard for monitoring live server metrics, exploring CPU and memory history, and managing files.
+- **Proxmox Home Server** — A compact virtualization host that runs a modded Minecraft server and serves as a home lab for storage and networking.
+- [Object Detection and Distance Estimation](https://github.com/SSpacesu/Image-Object-and-Depth-Detection-with-Matlab) — A MATLAB app that lets you click an object in a photo to see its label and estimated distance from the camera.
+- **Open Inventory** — A mobile inventory manager with barcode scanning, manual item entry, and database-backed inventory tracking.
+- [CardMatch](https://github.com/SSpacesu/CardMatch) — A browser memory game with randomized cards, flip animations, and a move counter.
+- **Java Clicker Game** — An incremental game where players spend earnings on upgrades that generate passive income.
