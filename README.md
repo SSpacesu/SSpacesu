@@ -7,8 +7,8 @@ I'm a Computer Science student and programmer who enjoys building practical proj
 **Languages:** Python, Java, JavaScript, TypeScript, SQL, MATLAB, HTML/CSS, GDScript  
 **Frameworks:** React, React Native, Expo, FastAPI, libGDX  
 **Databases:** PostgreSQL, MySQL  
-**Tools:** Git, GitHub, Docker, Vite, Gradle, Jira, Bash, PowerShell  
-**Networking:** TCP/IP, DNS, subnetting, SSH, Tailscale, Wireshark, Nmap  
+**Tools:** Git, GitHub, Docker, Vite, Jira, Bash, PowerShell  
+**Networking:** TCP/IP, DNS, subnetting, SSH, Tailscale, Wireshark
 **Systems & Virtualization:** Ubuntu Server, Proxmox VE, VMware Workstation, NGINX, systemd  
 **Storage & Hardware:** Samba/SMB, LVM, SMART diagnostics, drive cloning, PC assembly  
 **Computer Vision:** MATLAB App Designer, YOLOv4, Depth Pro, Depth Anything V2, ONNX
